@@ -1,0 +1,80 @@
+# OS
+Thumbs.db
+.DS_Store
+$RECYCLE.BIN/
+*.swp
+*.swo
+
+# Environment & secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+
+# Node.js
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.pnpm-debug.log*
+
+# Build / dist
+build/
+dist/
+.tmp/
+.temp/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+**/venv/
+**/.venv/
+
+# Logs
+*.log
+logs/
+
+# Testing & coverage
+.coverage*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.dmypy.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Caches
+.cache/
+coverage/
+
+# OS-specific (Windows)
+ehthumbs.db
+Desktop.ini
+
+# Archives & temp
+*.tgz
+*.tar.gz
+*.zip
+*.tmp
